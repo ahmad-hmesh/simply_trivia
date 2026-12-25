@@ -1,16 +1,3 @@
-// =====================================================
-//  DAILY QUIZ - script.js  (one file for ALL pages)
-//  1. Text for each language
-//  2. Small helper functions
-//  3. Language switching
-//  4. Loading the questions
-//  5. Showing the questions
-//  6. Checking answers and submitting
-//  7. Showing the result and the review
-//  8. PWA: service worker, manifest, daily reminder
-// =====================================================
-
-
 // ---------- 1. TEXT FOR EACH LANGUAGE ----------
 // Both languages must have EXACTLY the same keys.
 const text = {
@@ -441,7 +428,7 @@ if (resultBox) {
   const homeBtn = el("button", "", t("backHome"));
   homeBtn.type = "button";
   homeBtn.addEventListener("click", () => {
-    window.location.href = "../../../greeting.html";
+    window.location.href = "../../../index.html";
   });
   resultBox.appendChild(homeBtn);
 }
